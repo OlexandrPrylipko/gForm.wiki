@@ -94,32 +94,28 @@
     Браузер Firefox можно установить, выполнив команду <code>sudo apt-get install firefox</code>
 </p>
 <h5>
-    Способ 1. С помощью консоли, передавая в параметре названия клона, на котором нужно запустить тесты:
-</h5>
-<ol>  
-    <li>
-        В папке проекта <code>essaySharkBW-tests</code> в консоли выполнить команду 
-        <code>mvn clean test -Dtest=EssayBullsCom allure:serve -Dmaven.test.failure.ignore=true</code>, 
-        где в параметре <code>-Dtest</code> передаем название сайта в формате 
-        <a href="https://ru.wikipedia.org/wiki/CamelCase">CamelCase</a>, то есть каждое новое слово пишем с 
-        большой буквы.<br>  
-        Например: <code>EssayBullsCom</code>, <code>AssignCodeCom</code>, <code>WritingCheapCom</code>
-    </li>  
-    <li>
-        После прохождения тестов в браузере автоматически будет открыт отчет.
-    </li>  
-</ol>
-<h5>
-    Способ 2. С помощью консоли, выбирая нужный клон в списке:
+    Способ 1. С помощью консоли, выполнив команду:
 </h5>  
 <ol>  
     <li>
-        В папке проекта <code>essaySharkBW-tests</code> в консоли выполнить команду <code>./runTests.sh</code>, 
-        и выбрать клон, на котором нужно запустить тесты.
+        В папке проекта <code>gForm</code> в терминале выполнить команду <br>
+        <code>mvn clean test -Dtest=SendForm allure:serve -Dmaven.test.failure.ignore=true</code> <br>
     </li>  
     <li>
         После прохождения тестов в браузере автоматически будет открыт отчет.
     </li>  
+</ol>  
+<h5>
+    Способ 2. Запустив в проводнике файл runTests.sh:
+</h5>  
+<ol>  
+    <li>
+        В папке проекта <code>gForm</code> в консоли выполнить команду <code>./runTests.sh</code>.
+    </li>  
+    <li>
+        После прохождения тестов в браузере автоматически будет открыт отчет.
+    </li>  
+</ol>  
 </ol>
 <p>
     Отчеты о пройденных/заваленных тестах можно посмотреть в меню <code>Behaviors</code> в Allure-отчете, 
