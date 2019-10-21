@@ -63,10 +63,10 @@
      <li>
         Перейти в каталог, куда будет клонирован проект, например <code>/home/username/Documents/MyProjects</code>, 
         и в консоли выполнить команду <br>
-        <code>git clone https://gitlab.zae.cc/es/essaySharkBW-tests.git</code>
+        <code>https://github.com/OlexandrPrylipko/gForm.git</code>
      </li>  
      <li>
-        Перейти в папку проекта, выполнив команду <code>cd essaySharkBW-tests</code>
+        Перейти в папку проекта, выполнив команду <code>cd gForm</code>
      </li>
      <li>
         В терминале выполнить команду <code>./build.sh</code>, выбрать свою операционную систему, и дождаться 
